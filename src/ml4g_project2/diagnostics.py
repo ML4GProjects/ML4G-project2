@@ -9,12 +9,16 @@ import matplotlib.pyplot as plt
 import pandas as pd
 import scanpy as sc
 import seaborn as sns
+import yaml
 from sklearn.metrics import confusion_matrix
 
 from ml4g_project2.predict import N_MARKERS, make_model
-from ml4g_project2.sc_classify import CANONICAL_MARKERS, DATA, lognorm, run_cv
+from ml4g_project2.sc_classify import DATA, lognorm, run_cv
 
 PLOTS = Path("plots")
+# textbook markers per cell type (source and genes missing from the panel are in the yaml)
+_markers = yaml.safe_load((Path(__file__).parent / "canonical_markers.yaml").read_text())
+CANONICAL_MARKERS = {ct: v["markers"] for ct, v in _markers["cell_types"].items()}
 
 
 def plot_errors(y, groups, classes, oof, patient="P2"):

@@ -7,11 +7,10 @@ cd "$(dirname "$0")"
 
 out="${1:-ml4g_project2_submission.zip}"
 files=(
-  # a) code: predict.py imports sc_classify.py, which loads canonical_markers.yaml at import
+  # a) code: predict.py imports sc_classify.py
   src/ml4g_project2/__init__.py
   src/ml4g_project2/predict.py
   src/ml4g_project2/sc_classify.py
-  src/ml4g_project2/canonical_markers.yaml
   # b) environment
   pyproject.toml
   uv.lock

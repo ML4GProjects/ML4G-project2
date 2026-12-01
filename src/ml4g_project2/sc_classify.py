@@ -9,7 +9,6 @@ import numpy as np
 import pandas as pd
 import scanpy as sc
 import scipy.sparse as sp
-import yaml
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import brier_score_loss
@@ -20,10 +19,6 @@ from sklearn.preprocessing import StandardScaler
 DATA = Path("data")
 N_SPLITS = 5  # 5 train patients -> each fold holds out exactly one patient
 N_MARKERS = 10  # top marker genes per cell type (best in sweep_markers.py), picked on the training fold only
-
-# textbook markers per cell type (source and genes missing from the panel are in the yaml)
-_markers = yaml.safe_load((Path(__file__).parent / "canonical_markers.yaml").read_text())
-CANONICAL_MARKERS = {ct: v["markers"] for ct, v in _markers["cell_types"].items()}
 
 
 def lognorm(X, target_sum=1e4):
