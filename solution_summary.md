@@ -1,7 +1,7 @@
 # Project 2: Solution Summary
 
 - **Kaggle team name:** The Genome R&D Division
-- **Selected submission:** TODO (timestamp), public score **0.142** (commit `868764c`, `results/submission.csv`)
+- **Selected submission:** 2026-11-18 16:29:06, public score **0.14208** (commit `868764c`, `results/submission.csv`)
 
 ## Theory questions
 
@@ -35,4 +35,10 @@
 
 ## Contributions
 
-TODO: state which parts you did yourself.
+DK conducted EDA across the dataset, in particular assessing risk of batch effects and cell cycle effects impairing downstream tasks (these turned out to not be an issue). 
+
+RT proposed, implemented and ran hyperparameter selection for the sc classifier (regularization strength, number of genes selected etc.), as well as constructing signature matrices for our cell types.
+
+DK also implemented our referenced-based apporach via NNLS and identified that shrinkage improved performance.
+
+
