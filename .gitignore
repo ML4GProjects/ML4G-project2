@@ -18,3 +18,7 @@ Thumbs.db
 
 # experiment outputs and caches (regenerable)
 experiments/out/
+
+solution_summary.md
+
+.DS_Store
