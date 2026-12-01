@@ -5,9 +5,9 @@
 
 ## Theory questions
 
-**a) Differences in data collection lead to differences in the scRNA-seq data. This can include library size differences, ambient RNA contamination, altered gene expression due to patient heterogenitiy or conditions under which the experiment was performed. To correct batch effects you can use various data integration techniques e.g. scVI which includes a batch covariate in the model.
+a) Differences in data collection lead to differences in the scRNA-seq data. This can include library size differences, ambient RNA contamination, altered gene expression due to patient heterogenitiy or conditions under which the experiment was performed. To correct batch effects you can use various data integration techniques e.g. scVI which includes a batch covariate in the model.
 
-**b) 
+b) 
 
 - Reference-based:
   - Pros: directly interpretable
